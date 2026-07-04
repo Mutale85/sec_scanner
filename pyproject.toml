@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secscanner"
+version = "0.1.0"
+description = "Safe, non-destructive web & system security scanner for authorized testing."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["requests>=2.25"]
+
+[project.scripts]
+secscanner = "secscanner.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["secscanner*"]
